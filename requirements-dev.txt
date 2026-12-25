@@ -1,0 +1,10 @@
+# Extra packages for the notebook and tests
+-r requirements.txt
+imbalanced-learn==0.14.2
+statsmodels==0.15.0
+scipy==1.18.1
+matplotlib==3.11.2
+jupyter
+nbconvert==7.18.0
+ipykernel==7.4.0
+pytest==9.1.1
