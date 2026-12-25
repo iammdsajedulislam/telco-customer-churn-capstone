@@ -1,5 +1,9 @@
 # Telco Customer Churn Prediction
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://telco-customer-churn-capstone-guouq7cvxpmwmxjy6fiepq.streamlit.app/)
+
+**Live demo:** [open the churn prediction app](https://telco-customer-churn-capstone-guouq7cvxpmwmxjy6fiepq.streamlit.app/)
+
 An end-to-end capstone project that finds telecom customers who are likely to leave, so a retention team can contact them first. It covers data cleaning, EDA, model selection, evaluation and a Streamlit app.
 
 By Md. Sajedul Islam. See the [slides](reports/Telco_Churn_Presentation.pdf) for a short version.
@@ -135,6 +139,8 @@ XGBoost had the best average, but the margin is small: it beat Gradient Boosting
 The model leans on the same features the EDA pointed to: tenure, contract and internet service.
 
 ## The app
+
+Try it [live on Streamlit](https://telco-customer-churn-capstone-guouq7cvxpmwmxjy6fiepq.streamlit.app/).
 
 ![Prediction page](reports/figures/09_app_predict.png)
 
